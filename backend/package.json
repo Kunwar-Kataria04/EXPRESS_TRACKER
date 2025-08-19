@@ -7,7 +7,7 @@
     "dev": "nodemon server.js"
   },
   "keywords": [],
-  "author": "abhaijeet singh",
+  "author": "Kunwar Kataria",
   "license": "ISC",
   "description": "",
   "dependencies": {
